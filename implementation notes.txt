@@ -1,0 +1,7 @@
+1. Work with a combination of HTML and Vanilla CSS.
+2. Ignore the black strip on the banner
+4. Use font awesome for icons
+5. Popular Campaigns section >  first box showing hover effect. No need to implement the slider, but make sure to match it visually.
+7. Use exact colors as per the design. You may use color picker tools.
+8. Font family https://fonts.google.com/specimen/Jost
+9. Make it responsive across all standard devices.
