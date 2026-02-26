@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Jost", sans-serif;
+    background-color: #fbfaff;
+}
+
+img {
+    vertical-align: middle;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.contact-section {
+    background-color: #ea062b;
+    color: #fff;
+}
+
+.contact-section-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.contact-section-wrapper a {
+    color: #fff;
+}
+
+.contact-section-wrapper>.contact-item {
+    padding-block: 15px;
+}
+
+.contact-section-wrapper>.contact-item:not(:last-child) {
+    background-color: #000;
+}
+
+.contact-section-wrapper>.contact-item:not(:last-child) i {
+    padding-right: 25px;
+    border-right: 1px solid #fff;
+    vertical-align: middle;
+    padding-block: 2px;
+}
+
+.contact-section-wrapper>.contact-item:last-child {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+
+}
+
+.contact-item span {
+    vertical-align: middle;
+    padding-left: 10px;
+}
+
+.contact-item {
+    flex: 0 0 100%;
+}
+
+.contact-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+}
+
+.social-media-handels {
+    display: flex;
+    gap: 10px;
+}
+
+.social-media-handels>a {
+    padding: 4px;
+    background: #fff;
+    color: #ea062b;
+}
+
+
+.navbar {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-logo {
+    background: #ea062b;
+    padding-inline: 150px;
+    padding-block: 20px;
+}
+
+.navbar-logo a {
+    font-weight: 700;
+    font-size: 2.5rem;
+    color: #fff;
+}
+
+nav {
+    flex: 1;
+    display: none;
+    justify-content: end;
+    padding-right: 120px;
+}
+
+nav a {
+    color: #000;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.navbar-menu {
+    display: flex;
+    gap: 50px;
+    color: #000;
+}
+
+.navbar-menu a:hover,
+.nav-item--active {
+    color: #ea062b;
+}
+
+.hero-section {
+    position: relative;
+    background: url(./images/hero-five-banner.jpg) center / cover no-repeat;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, #ffffff79, #ffffff24);
+    z-index: 1;
+}
+
+.hero-section-wrapper {
+    padding-block: 80px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-intro-video {
+    color: #000;
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+.hero-intro-video span {
+    vertical-align: middle;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.hero-semi-title {
+    color: #ea062b;
+    font-size: 2.5rem;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.hero-title {
+    font-size: 5rem;
+    max-width: min(700px, 100%);
+    line-height: 1;
+    margin-bottom: 70px;
+}
+
+.cta-button {
+    background-color: #ea062b;
+    color: #fff;
+    padding-block: 15px;
+    padding-inline: 40px;
+    font-size: 1.3rem;
+}
+
+.explore-now-btn {
+    display: inline-block;
+    margin-bottom: 130px;
+}
+
+.action-items {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+.two-col-card {
+    flex: 0 0 100%;
+}
+
+.action-card {
+    display: flex;
+    color: #fff;
+    padding: 30px;
+}
+
+.register-card {
+    background-color: #000;
+}
+
+.donate-card {
+    background-color: #ea062b;
+}
+
+.card-content {
+    flex: 0 0 90%;
+}
+
+.action-card a {
+    flex: 0 0 10%;
+    display: inline-block;
+    align-self: center;
+    text-align: end;
+}
+
+.action-card-title {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.action-card-subtitle {
+    font-size: 1.2rem;
+    max-width: min(450px, 100%);
+}
+
+.container-full {
+    width: 100%;
+}
+
+.container {
+    width: 100%;
+    padding-inline: 12px;
+    margin: 0 auto;
+}
+
+@media (min-width: 576px) {
+    .container {
+        max-width: 540px;
+    }
+}
+
+
+@media (min-width: 768px) {
+    .container {
+        max-width: 720px;
+    }
+}
+
+@media (min-width: 992px) {
+    .container {
+        max-width: 960px;
+    }
+
+    .two-col-card {
+        flex: 0 0 50%;
+    }
+
+    .contact-item {
+        flex: 0 0 50%;
+    }
+
+    nav {
+        display: flex;
+    }
+}
+
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1140px;
+    }
+
+    .contact-item {
+        flex: 0 0 25%;
+    }
+}
+
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1320px;
+    }
+}
