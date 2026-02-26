@@ -28,7 +28,7 @@ a {
 }
 
 .contact-section {
-    background-color: #ea062b;
+    background-color: #000;
     color: #fff;
 }
 
@@ -45,8 +45,8 @@ a {
     padding-block: 15px;
 }
 
-.contact-section-wrapper>.contact-item:not(:last-child) {
-    background-color: #000;
+.contact-section-wrapper>.contact-item:last-child {
+    background-color: #ea062b;
 }
 
 .contact-section-wrapper>.contact-item:not(:last-child) i {
@@ -94,11 +94,12 @@ a {
 .navbar {
     display: flex;
     align-items: center;
+    justify-content: space-between;
 }
 
 .navbar-logo {
     background: #ea062b;
-    padding-inline: 150px;
+    padding-inline: 100px;
     padding-block: 20px;
 }
 
@@ -112,7 +113,7 @@ nav {
     flex: 1;
     display: none;
     justify-content: end;
-    padding-right: 120px;
+    /* padding-right: 120px; */
 }
 
 nav a {
@@ -130,6 +131,11 @@ nav a {
 .navbar-menu a:hover,
 .nav-item--active {
     color: #ea062b;
+}
+
+.navbar-toggle-btn {
+    border: none;
+    justify-self: end;
 }
 
 .hero-section {
@@ -274,6 +280,10 @@ nav a {
 
     nav {
         display: flex;
+    }
+
+    .navbar-toggle-btn {
+        display: none;
     }
 }
 
