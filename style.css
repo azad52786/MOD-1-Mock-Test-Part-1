@@ -47,6 +47,8 @@ a {
 
 .contact-section-wrapper>.contact-item:last-child {
     background-color: #ea062b;
+    box-shadow: 10px 0 0 50vw #ea062b;
+    clip-path: inset(0 -50vw);
 }
 
 .contact-section-wrapper>.contact-item:not(:last-child) i {
@@ -99,8 +101,10 @@ a {
 
 .navbar-logo {
     background: #ea062b;
-    padding-inline: 100px;
+    min-width: 200px;
     padding-block: 20px;
+    box-shadow: -10px 0 0 50vw #ea062b;
+    clip-path: inset(0 0 0 -50vw);
 }
 
 .navbar-logo a {
@@ -284,6 +288,10 @@ nav a {
 
     .navbar-toggle-btn {
         display: none;
+    }
+
+    .contact-section-wrapper>.contact-item:last-child {
+        clip-path: inset(0 -50vw 0 0);
     }
 }
 
